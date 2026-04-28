@@ -1,0 +1,10 @@
+[package]
+name = "kuznechik"
+version = "1.0.0"
+edition = "2021"
+description = "Rust implementation of the Kuznechik (GOST R 34.12-2015) block cipher"
+authors = ["Antigravity"]
+license = "MIT"
+
+[dependencies]
+# No dependencies
